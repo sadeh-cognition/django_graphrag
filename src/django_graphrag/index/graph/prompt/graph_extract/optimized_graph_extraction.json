@@ -1,0 +1,231 @@
+{
+  "traces": [],
+  "train": [],
+  "demos": [
+    {
+      "augmented": true,
+      "input_text": "The Verdantis's Central Institution is scheduled to meet on Monday and Thursday, with the institution planning to release its latest policy decision on Thursday at 1:30 p.m. PDT, followed by a press conference where Central Institution Chair Martin Smith will take questions. Investors expect the Market Strategy Committee to hold its benchmark interest rate steady in a range of 3.5%-3.75%.",
+      "entities": [
+        {
+          "name": "Verdantis Central Institution",
+          "type": "Organization",
+          "description": "The central banking institution of Verdantis, scheduled to meet on Monday and Thursday and to release its latest policy decision on Thursday at 1:30 p.m. PDT."
+        },
+        {
+          "name": "Martin Smith",
+          "type": "Person",
+          "description": "Chair of the Verdantis Central Institution, who will conduct a press conference following the policy decision and answer questions."
+        },
+        {
+          "name": "Market Strategy Committee",
+          "type": "Committee",
+          "description": "Committee within the Verdantis Central Institution responsible for setting the benchmark interest rate, which investors expect to remain steady at 3.5 %‑3.75 %."
+        },
+        {
+          "name": "Policy Decision",
+          "type": "Policy",
+          "description": "The latest monetary policy decision to be released on Thursday at 1:30 p.m. PDT by the Verdantis Central Institution."
+        },
+        {
+          "name": "Press Conference",
+          "type": "Event",
+          "description": "Event scheduled immediately after the policy decision release, where Chair Martin Smith will take questions."
+        }
+      ],
+      "relationships": [
+        {
+          "source_entity_name": "Verdantis Central Institution",
+          "target_entity_name": "Martin Smith",
+          "relationship_strength": 9,
+          "relationship_description": "Martin Smith is the chair of the Verdantis Central Institution."
+        },
+        {
+          "source_entity_name": "Verdantis Central Institution",
+          "target_entity_name": "Market Strategy Committee",
+          "relationship_strength": 7,
+          "relationship_description": "The Market Strategy Committee is a committee of the Verdantis Central Institution."
+        },
+        {
+          "source_entity_name": "Market Strategy Committee",
+          "target_entity_name": "Policy Decision",
+          "relationship_strength": 8,
+          "relationship_description": "The Market Strategy Committee drafts and authorizes the policy decision released by the institution."
+        },
+        {
+          "source_entity_name": "Policy Decision",
+          "target_entity_name": "Press Conference",
+          "relationship_strength": 8,
+          "relationship_description": "The release of the policy decision triggers the subsequent press conference."
+        },
+        {
+          "source_entity_name": "Martin Smith",
+          "target_entity_name": "Press Conference",
+          "relationship_strength": 9,
+          "relationship_description": "Martin Smith will conduct the press conference and take questions."
+        },
+        {
+          "source_entity_name": "Verdantis Central Institution",
+          "target_entity_name": "Press Conference",
+          "relationship_strength": 8,
+          "relationship_description": "The institution organizes and hosts the press conference following its policy decision release."
+        }
+      ]
+    },
+    {
+      "augmented": true,
+      "input_text": "TechGlobal's (TG) stock skyrocketed in its opening day on the Global Exchange Thursday. But IPO experts warn that the semiconductor corporation's debut on the public markets isn't indicative of how other newly listed companies may perform.\n\nTechGlobal, a formerly public company, was taken private by Vision Holdings in 2014. The well-established chip designer says it powers 85% of premium smartphones.",
+      "entities": [
+        {
+          "name": "TechGlobal",
+          "type": "Company",
+          "description": "A semiconductor corporation that designs chips and powers 85% of premium smartphones."
+        },
+        {
+          "name": "Global Exchange",
+          "type": "StockExchange",
+          "description": "The public market where TechGlobal's shares were listed and opened to investors."
+        },
+        {
+          "name": "Vision Holdings",
+          "type": "Company",
+          "description": "The investment firm that took TechGlobal private in 2014 and retains ownership."
+        },
+        {
+          "name": "premium smartphones",
+          "type": "Product",
+          "description": "High‑end mobile devices that rely on TechGlobal chips for a majority of their performance."
+        }
+      ],
+      "relationships": [
+        {
+          "source_entity_name": "TechGlobal",
+          "target_entity_name": "Global Exchange",
+          "relationship_strength": 8,
+          "relationship_description": "TechGlobal's shares were listed on the Global Exchange on its IPO day."
+        },
+        {
+          "source_entity_name": "Vision Holdings",
+          "target_entity_name": "TechGlobal",
+          "relationship_strength": 9,
+          "relationship_description": "Vision Holdings acquired TechGlobal and took it private in 2014."
+        },
+        {
+          "source_entity_name": "TechGlobal",
+          "target_entity_name": "premium smartphones",
+          "relationship_strength": 8,
+          "relationship_description": "TechGlobal's semiconductor designs power 85% of premium smartphones."
+        },
+        {
+          "source_entity_name": "TechGlobal",
+          "target_entity_name": "Vision Holdings",
+          "relationship_strength": 9,
+          "relationship_description": "Vision Holdings currently owns TechGlobal."
+        }
+      ]
+    },
+    {
+      "augmented": true,
+      "input_text": "Five Aurelians jailed for 8 years in Firuzabad and widely regarded as hostages are on their way home to Aurelia.\n\nThe swap orchestrated by Quintara was finalized when $8bn of Firuzi funds were transferred to financial institutions in Krohaara, the capital of Quintara.\n\nThe exchange initiated in Firuzabad's capital, Tiruzia, led to the four men and one woman, who are also Firuzi nationals, boarding a chartered flight to Krohaara.\n\nThey were welcomed by senior Aurelian officials and are now on their way to Aurelia's capital, Cashion.\n\nThe Aurelians include 39-year-old businessman Samuel Namara, who has been held in Tiruzia's Alhamia Prison, as well as journalist Durke Bataglani, 59, and environmentalist Meggie Tazbah, 53, who also holds Bratinas nationality.",
+      "entities": [
+        {
+          "name": "Aurelia",
+          "type": "Location",
+          "description": "A sovereign nation whose capital is Cashion"
+        },
+        {
+          "name": "Cashion",
+          "type": "Location",
+          "description": "Capital city of Aurelia"
+        },
+        {
+          "name": "Quintara",
+          "type": "Location",
+          "description": "Country whose capital is Krohaara"
+        },
+        {
+          "name": "Krohaara",
+          "type": "Location",
+          "description": "Capital city of Quintara"
+        },
+        {
+          "name": "Firuzabad",
+          "type": "Location",
+          "description": "Country whose capital is Tiruzia"
+        },
+        {
+          "name": "Tiruzia",
+          "type": "Location",
+          "description": "Capital city of Firuzabad"
+        },
+        {
+          "name": "Firuzi",
+          "type": "Nationality",
+          "description": "Nationality of persons originating from Firuzabad"
+        },
+        {
+          "name": "Bratinas",
+          "type": "Nationality",
+          "description": "Nationality of persons originating from Bratinas"
+        },
+        {
+          "name": "Alhamia Prison",
+          "type": "Institution",
+          "description": "Prison located in Tiruzia that held a captured Aurealian"
+        },
+        {
+          "name": "Samuel Namara",
+          "type": "Person",
+          "description": "39‑year‑old Aurealian businessman held in Alhamia Prison"
+        },
+        {
+          "name": "Durke Bataglani",
+          "type": "Person",
+          "description": "59‑year‑old Aurealian journalist"
+        },
+        {
+          "name": "Meggie Tazbah",
+          "type": "Person",
+          "description": "53‑year‑old Aurealian environmentalist who also holds Bratinas nationality"
+        },
+        {
+          "name": "Aurelians",
+          "type": "Group",
+          "description": "Five Aurealian nationals held in Firuzabad and later released"
+        }
+      ],
+      "relationships": [
+        {
+          "source_entity_name": "Quintara",
+          "target_entity_name": "Aurelians",
+          "relationship_strength": 5,
+          "relationship_description": "Quintara orchestr"
+        }
+      ]
+    }
+  ],
+  "signature": {
+    "instructions": "-Goal-\nGiven a text document that is potentially relevant to this activity and a list of entity types, identify all entities of those types from the text and all relationships among the identified entities.\n\n-Steps-\n1. Identify all entities. For each identified entity, extract the following information:\n- name: Name of the entity\n- type: Type of entity\n- description: Comprehensive description of the entity's attributes and activities\n\n2. From the entities identified in step 1, identify all pairs of (source_entity, target_entity) that are *clearly related* to each other.\nFor each pair of related entities, extract the following information:\n- source_entity_name: name of the source entity, as identified in step 1\n- target_entity_name: name of the target entity, as identified in step 1\n- relationship_description: explanation as to why you think the source entity and the target entity are related to each other\n- relationship_strength: a numeric score indicating strength of the relationship between the source entity and target entity\n\n3. Return output in English.",
+    "fields": [
+      {
+        "prefix": "Input Text:",
+        "description": "${input_text}"
+      },
+      {
+        "prefix": "Entities:",
+        "description": "${entities}"
+      },
+      {
+        "prefix": "Relationships:",
+        "description": "${relationships}"
+      }
+    ]
+  },
+  "lm": null,
+  "metadata": {
+    "dependency_versions": {
+      "python": "3.14",
+      "dspy": "3.1.3",
+      "cloudpickle": "3.1"
+    }
+  }
+}

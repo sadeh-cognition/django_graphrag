@@ -1,4 +1,14 @@
+from dataclasses import dataclass
+
 from loguru import logger
+
+
+def _empty_entities() -> list[Node]:
+    return []
+
+
+def _empty_relationships() -> list[Relationship]:
+    return []
 
 
 class GraphExtractor:
@@ -18,20 +28,18 @@ class GraphExtractor:
 
     def __call__(
         self, text: str, entity_types: list[str], source_id: str
-    ) -> tuple[pd.DataFrame, pd.DataFrame]:
+    ) -> tuple[list[Node], list[Relationship]]:
         """Extract entities and relationships from the supplied text."""
         try:
             # Invoke the entity extraction
             result = self._process_document(text, entity_types)
-        except Exception as e:  # pragma: no cover - defensive logging
+        except Exception:
             logger.exception("error extracting graph")
-            return _empty_entities_df(), _empty_relationships_df()
+            return _empty_entities(), _empty_relationships()
 
         return self._process_result(
             result,
             source_id,
-            TUPLE_DELIMITER,
-            RECORD_DELIMITER,
         )
 
     def _process_document(self, text: str, entity_types: list[str]) -> str:
@@ -79,8 +87,6 @@ class GraphExtractor:
         self,
         result: str,
         source_id: str,
-        tuple_delimiter: str,
-        record_delimiter: str,
     ) -> tuple[pd.DataFrame, pd.DataFrame]:
         """Parse the result string into entity and relationship data frames."""
         entities: list[dict[str, Any]] = []
